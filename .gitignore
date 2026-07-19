@@ -1,0 +1,13 @@
+
+data/
+outputs/
+*.wav
+*.mp3
+*.pt
+*.pth
+*.h5
+*.npz
+venv/
+.venv/
+__pycache__/
+.vscode/
